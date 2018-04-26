@@ -1,0 +1,1 @@
+Within the Blockchain context, smart contracts are scripts stored on the blockchain and smart contracts have a unique address. We trigger a smart contract by addressing a transaction to it. 
