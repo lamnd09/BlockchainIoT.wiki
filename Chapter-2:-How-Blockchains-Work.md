@@ -1,6 +1,8 @@
 # 1. How Blockchains work
 A blockchain is a distributed data structure that is replicated and shared among the member of a network. It was introduced with Bitcoin to solve the double-spending problem. As a result of how the nodes on the blockchain nework (miners) append validated, mutually agreed-upon trnsactions to it, the bitcoin blockchain houses the authoritative ledger transaction that establishes who own what. 
 
+![](https://bitsonblocks.files.wordpress.com/2015/09/blockchain_bag2.png)
+
 1) User interact with the blockchain via a pair of public key and private key. The private key is used to sign transactions and the public key is used to address them on the network. The use of asymmetric cryptography brings authentication, integrity, and non repudiation into the network. Every signed transaction is broadcasted by a user's noe to its one-hop peers. 
 2) The neighboring peers make sure this incoming transaction is valid before relaying it any further; invalid transactions are discarded. Eventually this transaction is spread across the entire network. 
 3) The transactions that have been collected and validated by the network using the process avove during an time interval, are ordered and packaged  into a timestamped candidate block. This process is called mining. The minging node broadcast this block back to the network.  
