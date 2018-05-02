@@ -1,0 +1,3 @@
+# 1. Proof of work 
+
+Proof of work is a mining process in which users install a powerful computer or mining rig to solve complex mathematical puzzles (PoW problem). Once several calculations are successfully performed for various transactions, the verified transactions are bundled together and stored on a new block on a distributed ledger or public blockchain. Mining verifies the legitimacy of a transaction and creates new currency units. 
