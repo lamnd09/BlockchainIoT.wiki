@@ -5,6 +5,9 @@ Basically, PoW is a system whereby the probability of mining a block is based on
 
 # 2. Proof of Stake
 In PoS, tolen holder get rewarded with transaction fees in return for validating transactions. Each validator  owns some stake in the network. 
-There are some significant
+There are some significant advantages of using PoS over PoW. 
+- PoS does not require significant computational power. As long as your laptop is online, this also makes it more energy efficient, meaning it does not consume extremely high amounts of electricity. 
+- PoS also provides a clear economic incentive for people to hold their tokens long-term. 
+- PoS has faster validation.
 
 ![](https://blockgeeks.com/wp-content/uploads/2017/03/infographics2017-01.png)
